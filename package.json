@@ -1,0 +1,23 @@
+{
+  "name": "dc1-flasher",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser (Web Serial) installer for Daylight DC-1 stock firmware",
+  "type": "module",
+  "scripts": {
+    "build:web": "esbuild web/main.ts --bundle --format=esm --target=chrome120 --outfile=web/dist/main.js --sourcemap",
+    "build:node": "esbuild tools/flash-node.ts --bundle --platform=node --target=node22 --format=esm --external:serialport --outfile=dist/flash-node.mjs",
+    "build": "npm run build:web && npm run build:node",
+    "typecheck": "tsc --noEmit",
+    "serve": "npx --yes http-server web -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/w3c-web-serial": "^1.0.7",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  },
+  "optionalDependencies": {
+    "serialport": "^13.0.0"
+  }
+}

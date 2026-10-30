@@ -32,3 +32,7 @@ Pick the firmware zip, click **Connect**, plug in the powered-off tablet, and se
 - `src/webserial.ts` – Web Serial transport
 - `web/` – the installer page
 - `tools/` – Node CLI (`serialport`) and test helpers used during development
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).

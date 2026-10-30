@@ -4,6 +4,7 @@
   "private": true,
   "description": "Browser (Web Serial) installer for Daylight DC-1 stock firmware",
   "type": "module",
+  "license": "GPL-3.0-or-later",
   "scripts": {
     "build:web": "esbuild web/main.ts --bundle --format=esm --target=chrome120 --outfile=web/dist/main.js --sourcemap",
     "build:node": "esbuild tools/flash-node.ts --bundle --platform=node --target=node22 --format=esm --external:serialport --outfile=dist/flash-node.mjs",
